@@ -17,7 +17,7 @@ Victron MPPT ──VE.Direct──> USB cable ──> MikroTik (tcp/9999) ──
 - 30 days of daily history, all-time extremes, temperature and charge settings,
   read from the charger's own memory. You see the last month right after the
   first connection.
-- One Python file, standard library only (Python 3.9+).
+- One Python file, standard library only (Python 3.11+).
 - Read-only: the only command it ever sends to the charger is *Get*. A test checks that.
 - Ready-made Grafana dashboard.
 
