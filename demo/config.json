@@ -1,0 +1,7 @@
+{
+  "listen": "0.0.0.0",
+  "port": 9437,
+  "devices": [
+    {"name": "Demo site", "instance": "192.0.2.1", "host": "simulator", "port": 9999}
+  ]
+}

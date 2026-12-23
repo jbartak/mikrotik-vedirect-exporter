@@ -1,0 +1,11 @@
+{
+  "listen": "127.0.0.1",
+  "port": 9437,
+  "devices": [
+    {
+      "name": "Mountain hut",
+      "host": "192.0.2.1",
+      "port": 9999
+    }
+  ]
+}

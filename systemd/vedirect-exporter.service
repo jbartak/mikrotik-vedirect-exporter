@@ -1,0 +1,13 @@
+[Unit]
+Description=Victron VE.Direct exporter (MikroTik serial port over TCP to Prometheus)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /usr/local/bin/vedirect_exporter.py /etc/vedirect-exporter.json
+DynamicUser=yes
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
